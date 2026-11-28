@@ -7717,6 +7717,18 @@
   },
   {
     "date": "2026-11-28",
+    "heure": "20H",
+    "type": "Digital",
+    "numeros": [
+      39,
+      51,
+      60,
+      77,
+      89
+    ]
+  },
+  {
+    "date": "2026-11-28",
     "heure": "8H",
     "type": "Digital",
     "numeros": [
