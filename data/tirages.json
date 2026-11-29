@@ -7777,6 +7777,18 @@
   },
   {
     "date": "2026-11-29",
+    "heure": "18H",
+    "type": "Star",
+    "numeros": [
+      17,
+      25,
+      58,
+      71,
+      82
+    ]
+  },
+  {
+    "date": "2026-11-29",
     "heure": "8H",
     "type": "Digital",
     "numeros": [
