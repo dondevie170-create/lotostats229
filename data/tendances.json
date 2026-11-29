@@ -1,5 +1,5 @@
 {
-  "total_tirages": 650,
+  "total_tirages": 651,
   "dernier_tirage": {
     "date": "2026-11-29",
     "heure": "8H",
@@ -15,31 +15,31 @@
   "doubles_actifs": [],
   "a_surveiller": [
     44,
-    26,
     13,
+    26,
     75,
     20
   ],
   "numeros_en_retard": [
     {
       "numero": 81,
-      "ecart": 82
+      "ecart": 83
     },
     {
       "numero": 4,
-      "ecart": 54
+      "ecart": 55
     },
     {
       "numero": 31,
-      "ecart": 53
+      "ecart": 54
     },
     {
       "numero": 46,
-      "ecart": 42
+      "ecart": 43
     },
     {
       "numero": 88,
-      "ecart": 42
+      "ecart": 43
     }
   ],
   "duos_frequents": [
