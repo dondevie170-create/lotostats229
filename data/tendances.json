@@ -1,45 +1,45 @@
 {
-  "total_tirages": 652,
+  "total_tirages": 657,
   "dernier_tirage": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "heure": "8H",
     "type": "Digital",
     "numeros": [
-      6,
-      13,
+      9,
+      16,
+      21,
       67,
-      79,
-      86
+      80
     ]
   },
   "doubles_actifs": [],
   "a_surveiller": [
     44,
-    13,
-    26,
-    75,
-    20
+    16,
+    53,
+    65,
+    19
   ],
   "numeros_en_retard": [
     {
       "numero": 81,
-      "ecart": 84
-    },
-    {
-      "numero": 4,
-      "ecart": 56
+      "ecart": 89
     },
     {
       "numero": 31,
-      "ecart": 55
-    },
-    {
-      "numero": 46,
-      "ecart": 44
+      "ecart": 60
     },
     {
       "numero": 88,
-      "ecart": 44
+      "ecart": 49
+    },
+    {
+      "numero": 36,
+      "ecart": 48
+    },
+    {
+      "numero": 11,
+      "ecart": 45
     }
   ],
   "duos_frequents": [
