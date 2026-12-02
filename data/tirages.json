@@ -7969,6 +7969,18 @@
   },
   {
     "date": "2026-12-02",
+    "heure": "11H",
+    "type": "Star",
+    "numeros": [
+      20,
+      22,
+      24,
+      49,
+      64
+    ]
+  },
+  {
+    "date": "2026-12-02",
     "heure": "8H",
     "type": "Digital",
     "numeros": [
