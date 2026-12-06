@@ -1,5 +1,5 @@
 {
-  "total_tirages": 691,
+  "total_tirages": 692,
   "dernier_tirage": {
     "date": "2026-12-06",
     "heure": "8H",
@@ -25,23 +25,23 @@
   "numeros_en_retard": [
     {
       "numero": 81,
-      "ecart": 123
+      "ecart": 124
     },
     {
       "numero": 70,
-      "ecart": 68
+      "ecart": 69
     },
     {
       "numero": 72,
-      "ecart": 68
+      "ecart": 69
     },
     {
       "numero": 59,
-      "ecart": 62
+      "ecart": 63
     },
     {
       "numero": 52,
-      "ecart": 59
+      "ecart": 60
     }
   ],
   "duos_frequents": [
@@ -61,6 +61,13 @@
     },
     {
       "paire": [
+        55,
+        65
+      ],
+      "fois": 7
+    },
+    {
+      "paire": [
         17,
         19
       ],
@@ -70,13 +77,6 @@
       "paire": [
         13,
         17
-      ],
-      "fois": 7
-    },
-    {
-      "paire": [
-        17,
-        62
       ],
       "fois": 7
     }
@@ -108,17 +108,17 @@
     },
     {
       "trio": [
-        13,
-        17,
-        31
+        40,
+        55,
+        65
       ],
       "fois": 3
     },
     {
       "trio": [
-        8,
-        56,
-        79
+        13,
+        17,
+        31
       ],
       "fois": 3
     }
