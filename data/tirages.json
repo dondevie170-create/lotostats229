@@ -8293,6 +8293,18 @@
   },
   {
     "date": "2026-12-06",
+    "heure": "20H",
+    "type": "Digital",
+    "numeros": [
+      20,
+      26,
+      36,
+      69,
+      83
+    ]
+  },
+  {
+    "date": "2026-12-06",
     "heure": "8H",
     "type": "Digital",
     "numeros": [
