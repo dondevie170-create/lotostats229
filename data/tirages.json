@@ -8329,6 +8329,18 @@
   },
   {
     "date": "2026-12-07",
+    "heure": "00H",
+    "type": "Digital",
+    "numeros": [
+      16,
+      42,
+      52,
+      57,
+      65
+    ]
+  },
+  {
+    "date": "2026-12-07",
     "heure": "11H",
     "type": "Fortune",
     "numeros": [
