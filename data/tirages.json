@@ -8401,6 +8401,54 @@
   },
   {
     "date": "2026-12-08",
+    "heure": "11H",
+    "type": "Fortune",
+    "numeros": [
+      52,
+      56,
+      61,
+      72,
+      74
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "heure": "14H",
+    "type": "Fortune",
+    "numeros": [
+      15,
+      17,
+      25,
+      60,
+      74
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "heure": "18H",
+    "type": "Fortune",
+    "numeros": [
+      37,
+      42,
+      57,
+      75,
+      84
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "heure": "20H",
+    "type": "Digital",
+    "numeros": [
+      1,
+      56,
+      59,
+      68,
+      83
+    ]
+  },
+  {
+    "date": "2026-12-08",
     "heure": "8H",
     "type": "Digital",
     "numeros": [
