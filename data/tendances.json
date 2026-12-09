@@ -1,47 +1,45 @@
 {
-  "total_tirages": 706,
+  "total_tirages": 707,
   "dernier_tirage": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "heure": "8H",
     "type": "Digital",
     "numeros": [
-      14,
-      27,
-      43,
-      55,
-      82
+      10,
+      15,
+      28,
+      50,
+      86
     ]
   },
-  "doubles_actifs": [
-    55
-  ],
+  "doubles_actifs": [],
   "a_surveiller": [
-    72,
+    84,
+    16,
+    3,
     44,
-    41,
-    79,
-    65
+    60
   ],
   "numeros_en_retard": [
     {
       "numero": 81,
-      "ecart": 138
+      "ecart": 139
     },
     {
       "numero": 70,
-      "ecart": 83
+      "ecart": 84
     },
     {
       "numero": 2,
-      "ecart": 67
+      "ecart": 68
     },
     {
       "numero": 48,
-      "ecart": 63
+      "ecart": 64
     },
     {
       "numero": 5,
-      "ecart": 60
+      "ecart": 61
     }
   ],
   "duos_frequents": [
