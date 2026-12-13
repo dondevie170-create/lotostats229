@@ -1,5 +1,5 @@
 {
-  "total_tirages": 731,
+  "total_tirages": 735,
   "dernier_tirage": {
     "date": "2026-12-13",
     "heure": "8H",
@@ -17,30 +17,30 @@
   ],
   "a_surveiller": [
     90,
-    35,
     86,
+    35,
     56,
     57
   ],
   "numeros_en_retard": [
     {
       "numero": 5,
-      "ecart": 85
+      "ecart": 89
     },
     {
       "numero": 63,
-      "ecart": 72
-    },
-    {
-      "numero": 79,
-      "ecart": 64
+      "ecart": 76
     },
     {
       "numero": 71,
-      "ecart": 58
+      "ecart": 62
     },
     {
       "numero": 45,
+      "ecart": 60
+    },
+    {
+      "numero": 21,
       "ecart": 56
     }
   ],
