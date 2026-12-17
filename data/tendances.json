@@ -1,5 +1,5 @@
 {
-  "total_tirages": 759,
+  "total_tirages": 760,
   "dernier_tirage": {
     "date": "2026-12-17",
     "heure": "8H",
@@ -25,23 +25,23 @@
   "numeros_en_retard": [
     {
       "numero": 71,
-      "ecart": 86
+      "ecart": 87
     },
     {
       "numero": 67,
-      "ecart": 69
+      "ecart": 70
     },
     {
       "numero": 3,
-      "ecart": 68
+      "ecart": 69
     },
     {
       "numero": 13,
-      "ecart": 52
+      "ecart": 53
     },
     {
       "numero": 39,
-      "ecart": 49
+      "ecart": 50
     }
   ],
   "duos_frequents": [
