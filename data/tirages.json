@@ -9193,6 +9193,18 @@
   },
   {
     "date": "2026-12-19",
+    "heure": "00H",
+    "type": "Digital",
+    "numeros": [
+      6,
+      20,
+      29,
+      53,
+      63
+    ]
+  },
+  {
+    "date": "2026-12-19",
     "heure": "11H",
     "type": "Star",
     "numeros": [
