@@ -9301,6 +9301,18 @@
   },
   {
     "date": "2026-12-20",
+    "heure": "20H",
+    "type": "Digital",
+    "numeros": [
+      8,
+      27,
+      38,
+      45,
+      63
+    ]
+  },
+  {
+    "date": "2026-12-20",
     "heure": "8H",
     "type": "Digital",
     "numeros": [
