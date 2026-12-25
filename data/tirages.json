@@ -9625,6 +9625,18 @@
   },
   {
     "date": "2026-12-25",
+    "heure": "00H",
+    "type": "Digital",
+    "numeros": [
+      20,
+      26,
+      40,
+      65,
+      73
+    ]
+  },
+  {
+    "date": "2026-12-25",
     "heure": "11H",
     "type": "Fortune",
     "numeros": [
