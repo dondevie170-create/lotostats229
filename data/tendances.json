@@ -1,5 +1,5 @@
 {
-  "total_tirages": 829,
+  "total_tirages": 830,
   "dernier_tirage": {
     "date": "2026-12-29",
     "heure": "8H",
@@ -23,23 +23,23 @@
   "numeros_en_retard": [
     {
       "numero": 37,
-      "ecart": 91
+      "ecart": 92
     },
     {
       "numero": 86,
-      "ecart": 83
+      "ecart": 84
     },
     {
       "numero": 52,
-      "ecart": 78
+      "ecart": 79
     },
     {
       "numero": 2,
-      "ecart": 75
+      "ecart": 76
     },
     {
       "numero": 3,
-      "ecart": 64
+      "ecart": 65
     }
   ],
   "duos_frequents": [
