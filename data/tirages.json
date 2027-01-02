@@ -10129,6 +10129,18 @@
   },
   {
     "date": "2027-01-01",
+    "heure": "00H",
+    "type": "Digital",
+    "numeros": [
+      1,
+      22,
+      24,
+      38,
+      84
+    ]
+  },
+  {
+    "date": "2027-01-01",
     "heure": "11H",
     "type": "Fortune",
     "numeros": [
